@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "projectResourceId": {
+      "value": "/subscriptions/9c53b2f0-860f-4c8d-a3a4-818e1b3fadaa/resourceGroups/Foundry-Sweden-group/providers/Microsoft.CognitiveServices/accounts/Foundry-Sweden-yuichii/projects/proj-swweden-yuichii-default"
+    },
+    "targetUrl": {
+      "value": "https://apim-japaneast-yuichii.azure-api.net"
+    },
+    "gatewayName": {
+      "value": "apim-japaneast-yuichii"
+    },
+    "connectionName": {
+      "value": "apim-japaneast-yuichii-connection"
+    },
+    "authType": {
+      "value": "ApiKey"
+    },
+    "isSharedToAll": {
+      "value": false
+    },
+    "deploymentInPath": {
+      "_comment": "true or false - Set based on setup guide to avoid 404 errors in agents",
+      "value": "true"
+    },
+    "inferenceAPIVersion": {
+      "_comment": "Set a proper value or leave empty if your gateway does not need it. Set based on setup guide to avoid 404 errors in agents",
+      "value": ""
+    },
+    "staticModels": {
+      "value": [
+        {
+          "name": "gemini",
+          "properties": {
+            "model": {
+              "name": "gemini-2.0-flash",
+              "version": "",
+              "format": "OpenAI"
+            }
+          }
+        },
+        {
+          "name": "gpt-5.2",
+          "properties": {
+            "model": {
+              "name": "gpt-5.2",
+              "version": "2025-12-11",
+              "format": "OpenAI"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
